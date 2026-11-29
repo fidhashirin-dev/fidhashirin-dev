@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**fidhashirin-dev/fidhashirin-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm FIDHA SHIRIN!
 
-Here are some ideas to get you started:
+### 💻 Aspiring Developer | Beginner Coder | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I'm currently learning programming and exploring the world of technology.
+
+✨ I love learning new things, solving problems, and creating simple projects.
+
+🚀 Always curious, always learning, and improving my coding skills one step at a time!
+
+---
+
+### 🛠️ About Me
+
+- 👩‍💻 Interested in Programming & Web Development
+- 🌱 Currently learning new technologies
+- 🎯 Working towards becoming a skilled developer
+- 💡 Love turning creative ideas into reality through code
+- 📚 Believe in continuous learning and improvement
+
+---
+
+### 💻 Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- Python
+
+---
+
+### 📊 GitHub Goals
+
+- 🚀 Build exciting projects
+- 🌱 Improve my coding skills
+- 💡 Explore new technologies
+- 🤝 Connect with other developers
+
+---
+
+### 🌐 Connect With Me
+
+- GitHub: [FIDHA SHIRIN](https://github.com/)
+
+---
+⭐ Thanks for visiting my profile!
